@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6c0212/x/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 仁王經科疏懸談
+  edition:
+    short: x
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X26/X26n0516.xml
+    old_id: X26n0516
+hash: sha256:2220b910bb661713630f5f2f9b2c498caab5001e9d53ececbbddc4a3726078e5

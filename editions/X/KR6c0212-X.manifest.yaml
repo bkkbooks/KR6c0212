@@ -1,0 +1,38 @@
+canonical_identifier: bkk:krp/KR6c0212/X/v1
+canonical_location: https://kanripo.org/bkk/KR6c0212/X/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 仁王經科疏懸談
+  identifiers:
+    krp: KR6c0212
+    cbeta: X26n0516
+    cbeta_old_id: X26n0516
+    authorityid: CA0002636
+    json_key: X0516
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X26/X26n0516.xml
+    old_id: X26n0516
+  edition:
+    short: X
+assets:
+  parts:
+  - {seq: 0, filename: KR6c0212_000-X.yaml, hash: 'sha256:2220b910bb661713630f5f2f9b2c498caab5001e9d53ececbbddc4a3726078e5'}
+  - {seq: 1, filename: KR6c0212_001-X.yaml, hash: 'sha256:699577d64d7443390c9279c0127b23f2f6deefcf5d6e791aa6abdc8d3e876ec6'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6c0212_000-X.markers.yaml, hash: 'sha256:6137fa472f98471096f4e17660b81099212762ac62552717244b190716e9191c'}
+  - {seq: 1, role: markers, filename: assets/KR6c0212_001-X.markers.yaml, hash: 'sha256:cab2932eff8d8418cc12a4b7949b6bff37696eab06f5e3674c031d2bc6897c98'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6c0212_X_001-juan-start
+    span:
+    - body
+    - 0
+    - 17572
+  label: 仁王護國般若波羅蜜多經科疏懸譚
+  type: juan
+  level: 1
+hash: sha256:075ecb2e048f19cb5d24a1ade8a8d23cf084a46c656c49b1b7a3670ef4c90524
